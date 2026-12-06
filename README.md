@@ -2,9 +2,9 @@
 
 **Speech-to-text notebook that runs entirely on your device.** Record a meeting or a lecture, or open an audio file; Kâtip writes it down with OpenAI's Whisper model running *inside the browser*. Nothing is uploaded: no server, no account, no API key.
 
-**▶ Live: https://numanak-b221210105.github.io/katip/** (works on phone and desktop, installable as an app)
+**▶ Live: https://numan-ak.github.io/katip/** (works on phone and desktop, installable as an app)
 
-[![CI](https://github.com/numanak-b221210105/katip/actions/workflows/ci.yml/badge.svg)](https://github.com/numanak-b221210105/katip/actions/workflows/ci.yml)
+[![CI](https://github.com/numan-ak/katip/actions/workflows/ci.yml/badge.svg)](https://github.com/numan-ak/katip/actions/workflows/ci.yml)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-1d2a44)
 ![PWA](https://img.shields.io/badge/PWA-offline-c2412d)
 ![License](https://img.shields.io/badge/license-MIT-1d2a44)
@@ -55,7 +55,7 @@ The note page has a **"How does it work?"** panel showing the model, the backend
 Requires Node 20+.
 
 ```bash
-git clone https://github.com/numanak-b221210105/katip
+git clone https://github.com/numan-ak/katip
 cd katip
 npm install
 npm run dev        # http://localhost:5173
@@ -105,7 +105,7 @@ tests/             Vitest
 
 **Kâtip**, konuşmayı tamamen cihazında yazıya döken bir not defteri. Toplantıyı ya da dersi kaydet veya bir ses dosyası aç; Whisper modeli *tarayıcının içinde* çalışır ve metni yazar. Hiçbir şey yüklenmez: sunucu yok, hesap yok, API anahtarı yok.
 
-**Canlı:** https://numanak-b221210105.github.io/katip/ (telefonda ve bilgisayarda çalışır, uygulama olarak yüklenebilir)
+**Canlı:** https://numan-ak.github.io/katip/ (telefonda ve bilgisayarda çalışır, uygulama olarak yüklenebilir)
 
 - Konuşurken **canlı yazıya dökme**; gri taslak metin yaklaşık 25 saniyede bir kesinleşir.
 - **Ses/video dosyası açma** ya da sayfaya sürükleyip bırakma.
