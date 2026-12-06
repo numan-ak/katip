@@ -465,7 +465,7 @@ function settingsView(): HTMLElement {
     h("div", { class: "card" }, h("h2", { class: "label" }, t("storage")), storage,
       h("button", { class: "btn ghost sm", onclick: async (e: Event) => { await clearModelCache(); (e.currentTarget as HTMLElement).textContent = t("cleared"); } }, icon("trash"), t("clearModels"))),
     h("div", { class: "card" }, h("h2", { class: "label" }, t("privacy")), h("p", {}, t("howText"))),
-    h("p", { class: "muted small" }, "Kâtip · MIT · ", h("a", { href: "https://github.com/numanak-b221210105/katip" }, "GitHub")));
+    h("p", { class: "muted small" }, "Kâtip · MIT · ", h("a", { href: "https://github.com/numan-ak/katip" }, "GitHub")));
 }
 
 // ---------- misc ----------
