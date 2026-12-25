@@ -415,7 +415,7 @@ function noteView(n: Note): HTMLElement {
             exp("txt", toTxt(n.segments), "text/plain"), exp("md", md(), "text/markdown"),
             exp("srt", toSrt(n.segments), "application/x-subrip"), exp("vtt", toVtt(n.segments), "text/vtt")),
           h("div", { class: "exports" },
-            h("button", { class: "btn ghost sm", onclick: async (e: Event) => { await navigator.clipboard.writeText(toTxt(n.segments)); (e.currentTarget as HTMLElement).lastChild!.textContent = t("copied"); } }, icon("copy"), h("span", {}, t("copy"))),
+            h("button", { class: "btn ghost sm", onclick: async (e: Event) => { const b = e.currentTarget as HTMLElement; await navigator.clipboard.writeText(toTxt(n.segments)); b.lastChild!.textContent = t("copied"); } }, icon("copy"), h("span", {}, t("copy"))),
             "share" in navigator && h("button", { class: "btn ghost sm", onclick: () => shareNote(n, md()) }, icon("share"), t("share")),
             h("button", { class: "btn ghost sm danger", onclick: async () => { if (confirm(t("confirmDel"))) { await deleteNote(n.id); go("#/notes"); } } }, icon("trash"), t("del")))),
         h("details", { class: "card how" },
@@ -463,7 +463,7 @@ function settingsView(): HTMLElement {
     h("div", { class: "card" }, h("h2", { class: "label" }, t("uiLang")),
       h("div", { class: "opts" }, radio("ui", "tr", settings.ui, "Türkçe", (v) => { settings.ui = v; setLang(v); }), radio("ui", "en", settings.ui, "English", (v) => { settings.ui = v; setLang(v); }))),
     h("div", { class: "card" }, h("h2", { class: "label" }, t("storage")), storage,
-      h("button", { class: "btn ghost sm", onclick: async (e: Event) => { await clearModelCache(); (e.currentTarget as HTMLElement).textContent = t("cleared"); } }, icon("trash"), t("clearModels"))),
+      h("button", { class: "btn ghost sm", onclick: async (e: Event) => { const b = e.currentTarget as HTMLElement; await clearModelCache(); b.textContent = t("cleared"); } }, icon("trash"), t("clearModels"))),
     h("div", { class: "card" }, h("h2", { class: "label" }, t("privacy")), h("p", {}, t("howText"))),
     h("p", { class: "muted small" }, "Kâtip · MIT · ", h("a", { href: "https://github.com/numan-ak/katip" }, "GitHub")));
 }
