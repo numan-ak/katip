@@ -1,7 +1,7 @@
 // Kâtip service worker: app shell offline, network-first for pages, cache-first for built assets.
 // Model weights are cached separately by the transcription library in Cache Storage.
-const CACHE = "katip-shell-v2";
-const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./icons/icon.svg", "./icons/icon-192.png"];
+const CACHE = "katip-shell-v3";
+const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./welcome.js", "./icons/icon.svg", "./icons/icon-192.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
