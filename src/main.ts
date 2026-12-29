@@ -99,11 +99,13 @@ function route(): { view: string; id?: string } {
 window.addEventListener("hashchange", render);
 const go = (hash: string) => { if (location.hash !== hash) location.hash = hash; else render(); };
 
+const HOME_TITLE = document.title || "Kâtip";
+
 async function render() {
   notes = await listNotes();
   const r = route();
   app.replaceChildren(shell(r.view, await body(r)));
-  document.title = r.view === "note" ? `${notes.find((n) => n.id === r.id)?.title ?? ""} · Kâtip` : "Kâtip";
+  document.title = r.view === "note" ? `${notes.find((n) => n.id === r.id)?.title ?? ""} · Kâtip` : HOME_TITLE;
 }
 
 async function body(r: { view: string; id?: string }): Promise<HTMLElement> {
@@ -465,7 +467,7 @@ function settingsView(): HTMLElement {
     h("div", { class: "card" }, h("h2", { class: "label" }, t("storage")), storage,
       h("button", { class: "btn ghost sm", onclick: async (e: Event) => { const b = e.currentTarget as HTMLElement; await clearModelCache(); b.textContent = t("cleared"); } }, icon("trash"), t("clearModels"))),
     h("div", { class: "card" }, h("h2", { class: "label" }, t("privacy")), h("p", {}, t("howText"))),
-    h("p", { class: "muted small" }, "Kâtip · MIT · ", h("a", { href: "https://github.com/numan-ak/katip" }, "GitHub")));
+    h("p", { class: "muted small" }, "Kâtip · MIT · ", h("a", { href: "https://github.com/numan-ak/katip" }, "GitHub"), " · ", h("a", { href: "https://numanak.com" }, "Numan AK")));
 }
 
 // ---------- misc ----------

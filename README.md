@@ -119,6 +119,10 @@ tests/             Vitest
 
 İlk kullanımda model indirilir (varsayılan *base* yaklaşık 80 MB). Hız cihaza bağlıdır: WebGPU olan bir bilgisayarda gerçek zamandan çok daha hızlı, eski bir telefonda *tiny* modeli önerilir. Anahtar kelimeler ve öne çıkanlar metindeki cümleleri seçer, yeni özet yazmaz. Tarayıcı depolaması silinebilir; saklamak istediğin notları dışa aktar.
 
+## Author
+
+**Numan AK** · [numanak.com](https://numanak.com) · [GitHub](https://github.com/numan-ak) · [LinkedIn](https://www.linkedin.com/in/numan-ak) · [hello@numanak.com](mailto:hello@numanak.com)
+
 ## License
 
 MIT © Numan AK
